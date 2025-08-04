@@ -1,0 +1,217 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+header nav {
+    min-height: 200px;
+}
+.outline-none:focus {
+    border-color: black !important;
+}
+/* card styles */
+.home .card{
+    border: 4px solid black;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.home .text a{
+    background-color: rgb(11, 47, 91);
+    color: white !important;
+    outline: thick double black;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    transition: 0.5s ease;
+}
+
+.home .text a:hover{
+    background-color: white;
+    color: black !important;
+}
+.back-img {
+    width: 100%;
+    background-color: rgb(37, 37, 37);
+    height: 30vh;
+}
+/* home section start */
+.home .card {
+    border: 4px solid black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.home .text a {
+    background-color: rgb(11, 47, 91);
+    color: white !important;
+    outline: thick double black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    transition: 0.5s ease;
+}
+
+.home .text a:hover {
+    background-color: white;
+    color: black !important;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+  }
+  
+  .image-container .main-img {
+    width: 100%;
+    height: auto;
+    transition: opacity 0.3s ease;
+  }
+  
+  .image-container .hover-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  
+  .image-container:hover .main-img {
+    opacity: 0; /* Main image ko hide karenge */
+  }
+  
+  .image-container:hover .hover-img {
+    opacity: 1; /* Hover image ko show karenge */
+  }
+  
+
+/* Badge Styling */
+.badge {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    padding: 5px 10px;
+    margin: 6px;
+    background-color: rgb(43, 39, 39);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0px !important;
+  }
+  
+  .badge-main {
+    z-index: 2; /* Main Image badge */
+  }
+  
+  .badge-hover {
+    z-index: 3; /* Hover Image badge */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  
+  .image-container:hover .badge-hover {
+    opacity: 1; /* Show hover badge on hover */
+  }
+  
+  .image-container:hover .badge-main {
+    opacity: 0; /* Hide main badge on hover */
+  }
+  .hover-text {
+    position: absolute;
+    bottom: -40px; /* Text initially image ke neeche chhupa rahega */
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background-color: rgba(190, 186, 186, 0.651);
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 0px;
+    opacity: 0;
+    transform: translateY(20px); /* Initial translation */
+    transition: all 0.4s ease; /* Smooth transition */
+  }
+  
+  .image-container:hover .hover-text {
+    opacity: 1; /* Text visible ho jayega */
+    transform: translateY(0); /* Text neeche se uthega */
+    bottom: 0px; /* Final position pe aayega */
+  }
+
+  .new-arrivals .text-1 button{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    transition: 0.5s ease;
+  }
+
+  .new-arrivals .text-1 button:hover{
+    color: rgb(80, 76, 76);
+  }
+
+  
+     /* Reset Bootstrap Default Styles */
+     .carousel-indicators {
+        position: absolute;
+        bottom: 10px;  /* Adjust position */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px; /* Space between bullets */
+    }
+    
+    /* Perfect Circular Bullets */
+    .carousel-indicators button {
+        width: 14px;  /* Increase size for better round shape */
+        height: 14px;
+        border-radius: 50% !important;  /* Force circular shape */
+        background-color: gray; /* Default inactive color */
+        border: none;
+        opacity: 0.5; /* Light opacity for inactive bullets */
+        transition: opacity 0.5s ease, background-color 0.5s ease;
+    }
+  /* New Arrivals section end */
+
+  /* Customer section start */
+  .carousel-1{
+    background-color: rgba(41, 39, 39, 0.795);
+  }
+  .carousel-2{
+    background-color: black;
+  }
+
+  .carousel-inner .carrousel-item img{
+    object-fit: cover;
+    height: 100% !important;
+
+  }
+  /* Product and category styles */
+.product-items a{
+  text-decoration: none;
+  color:black;
+  margin: 2px;
+  font-size:16px;
+}
+.product-items a:hover{
+    text-decoration: underline ;
+   color:rgb(101, 101, 101);
+}
+.bages-button{
+   position: relative;
+}
+.product-images:hover .second-img{
+   
+   z-index:-1;
+}
+.details-icon{
+   transition: 0.3s all ease;
+}
+.details-icon i:hover{
+   color:green !important;
+}
+.product-detail .carousel-item {
+  height: 550px;
+}
+.product-detail .carousel-item  img {
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center center;
+}

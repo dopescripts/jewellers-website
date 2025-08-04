@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alijewelers | Best place to buy grams of gold and soil</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  </head>
+  <body>
+    <header class="bg-body-tertiary px-md-5 shadow-sm">
+      <nav class="navbar navbar-expand-lg mx-md-5 px-sm-5 flex-column justify-content-center align-items-center">
+        <div class="container-fluid mx-10 px-md-3 border-bottom border-black py-2">
+          <a class="display-6 link-dark fw-semibold text-decoration-underline" href="/">AliJewelers</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="d-flex gap-3 align-items-center">
+            <form class="d-flex" role="search" action="search-results.html" method="get">
+              <input class="form-control me-2 rounded-0 shadow-none outline-none" name="search" type="search" placeholder="Search" aria-label="Search" />
+            </form>
+            <!-- If not logged in -->
+            <div>
+              <a href="#signUpModal" data-bs-toggle="modal" class="link-dark text-decoration-none d-inline-flex gap-2 fs-5 fw-semibold"><i class="bi bi-person-circle"></i> Log In</a>
+            </div>
+            <!-- Full screen modal -->
+            <div class="modal fade" id="signUpModal">
+              <div class="modal-dialog modal-fullscreen-sm-down">
+                <div class="modal-content">
+                  <div class="modal-header border-0 p-4 pb-0">
+                    <button type="button" data-bs-dismiss="modal" class="btn-close"></button>
+                  </div>
+                  <div class="modal-body">
+                    <div class="container">
+                      <div class="row w-100 mx-auto py-5">
+                        <div class="col-md-12 text-center">
+                          <h1>Sign Up</h1>
+                          <p>Already a member? <a href="#signInModal" role="button" data-bs-toggle="modal">Log In</a></p>
+                        </div>
+                        <div class="col-12 justify-content-center text-center">
+                          <button type="button" class="btn btn-outline-dark rounded-0 d-inline-flex justify-content-around gap-4"><i class="bi bi-google"></i> Sign In with google</button>
+                          <button type="button" class="btn btn-outline-primary rounded-0 my-3 d-inline-flex justify-content-around gap-4"><i class="bi bi-facebook"></i> Sign In with facebook</button>
+                          <div class="d-flex justify-content-center">
+                            <div>
+                              <hr />
+                            </div>
+                            <span>OR</span>
+                            <div>
+                              <hr />
+                            </div>
+                          </div>
+                          <a role="button" href="#signInModal" data-bs-toggle="modal" class="btn btn-outline-info my-3 rounded-0 px-4"> <i class="bi bi-mail"></i> Signup with email </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal fade" id="signInModal">
+              <div class="modal-dialog modal-fullscreen-sm-down">
+                <div class="modal-content">
+                  <div class="modal-header border-0 p-4 pb-0">
+                    <button type="button" data-bs-dismiss="modal" class="btn-close"></button>
+                  </div>
+                  <div class="modal-body">
+                    <div class="container">
+                      <div class="row w-100 mx-auto py-5">
+                        <div class="col-md-12 text-center">
+                          <h1>Sign In</h1>
+                          <p>Not a member? <a href="#signUpModal" role="button" data-bs-toggle="modal">Sign Up</a></p>
+                        </div>
+                        <div class="col-md-10 justify-content-center mx-auto">
+                          <form action="">
+                            <div class="mb-3">
+                              <label for="email1" class="form-label">Email</label>
+                              <input id="email1" class="mt-0 py-0 form-control form-control-lg rounded-0 shadow-none border-0 border-bottom outline-none ps-0" />
+                            </div>
+                            <div class="mb-3">
+                              <label for="password" class="form-label">Password</label>
+                              <input id="password" class="mt-0 py-0 form-control form-control-lg rounded-0 shadow-none border-0 border-bottom outline-none ps-0" />
+                            </div>
+                            <div class="mb-3">
+                              <button type="submit" class="btn btn-outline-dark outline-none rounded-0 w-100">Submit</button>
+                            </div>
+                            <div class="form-check">
+                              <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault" checked />
+                              <label class="form-check-label" for="flexCheckDefault"> By signing in I agree that my account will be made public </label>
+                            </div>
+                          </form>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- If not logged in -->
+            <!-- if logged in -->
+            <div class="dropdown">
+              <button type="button" data-bs-toggle="dropdown" class="dropdown-toggle p-0 border-0 bg-transparent shadow-none rounded-circle" aria-expanded="false">
+                <img src="assets/images/placeholder.png" alt="placeholder image" width="40" />
+              </button>
+              <ul class="dropdown-menu rounded-0 py-0">
+                <li><a href="my-orders.html" class="dropdown-item">My Orders</a></li>
+                <li><a href="my-subscription.html" class="dropdown-item">My Subscription</a></li>
+                <li><a href="my-account.html" class="dropdown-item">My Account</a></li>
+                <li class="dropdown-divider"></li>
+                <li><a href="/logout" class="dropdown-item">Log Out</a></li>
+              </ul>
+            </div>
+            <!-- if logged in -->
+            <div>
+              <a href="cart.html"
+                ><svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="30" height="100%" viewBox="5.7 0 105.5 126.1" preserveAspectRatio="xMinYMax meet" data-hook="svg-icon-1">
+                  <path
+                    d="M99.8 28.4c0-1.2-0.9-2-2.1-2h-15c0 3.2 0 7.6 0 8.2 0 1.5-1.2 2.6-2.6 2.9 -1.5 0.3-2.9-0.9-3.2-2.3 0-0.3 0-0.3 0-0.6 0-0.9 0-4.7 0-8.2H40.1c0 3.2 0 7.3 0 8.2 0 1.5-1.2 2.9-2.6 2.9 -1.5 0-2.9-0.9-3.2-2.3 0-0.3 0-0.3 0-0.6 0-0.6 0-5 0-8.2h-15c-1.2 0-2 0.9-2 2L8.3 124c0 1.2 0.9 2.1 2.1 2.1h96.3c1.2 0 2.1-0.9 2.1-2.1L99.8 28.4z"
+                  ></path>
+                  <path
+                    d="M59.1 5.9c-2.9 0-2 0-2.9 0 -2 0-4.4 0.6-6.4 1.5 -3.2 1.5-5.9 4.1-7.6 7.3 -0.9 1.8-1.5 3.5-1.8 5.6 0 0.9-0.3 1.5-0.3 2.3 0 1.2 0 2.1 0 3.2 0 1.5-1.2 2.9-2.6 2.9 -1.5 0-2.9-0.9-3.2-2.3 0-0.3 0-0.3 0-0.6 0-1.2 0-2.3 0-3.5 0-3.2 0.9-6.4 2-9.4 1.2-2.3 2.6-4.7 4.7-6.4 3.2-2.9 6.7-5 11.1-5.9C53.5 0.3 55 0 56.7 0c1.5 0 2.9 0 4.4 0 2.9 0 5.6 0.6 7.9 1.8 2.6 1.2 5 2.6 6.7 4.4 3.2 3.2 5.3 6.7 6.4 11.1 0.3 1.5 0.6 3.2 0.6 4.7 0 1.2 0 2.3 0 3.2 0 1.5-1.2 2.6-2.6 2.9s-2.9-0.9-3.2-2.3c0-0.3 0-0.3 0-0.6 0-1.2 0-2.6 0-3.8 0-2.3-0.6-4.4-1.8-6.4 -1.5-3.2-4.1-5.9-7.3-7.3 -1.8-0.9-3.5-1.8-5.9-1.8C61.1 5.9 59.1 5.9 59.1 5.9L59.1 5.9z"
+                  ></path>
+                  <text x="58.5" y="77" dy=".35em" text-anchor="middle" class="uxskpx" data-hook="items-count">0</text>
+                </svg></a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="container-fluid py-3 justify-content-center">
+          <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+            <ul class="navbar-nav mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Everything Gold </a>
+                <ul class="dropdown-menu rounded-0">
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Gold Bracelets</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Gold Pendants</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Gold Chains</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Gold Rings</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Gold Hoop Earrings</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Gold Stud Earrings</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Everything Silver </a>
+                <ul class="dropdown-menu rounded-0">
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Silver Bracelets</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Silver Pendants</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Silver Chains</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Silver Rings</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Silver Hoop Earrings</a></li>
+                  <li><a href="category.html" target="_self" class="dropdown-item" tabindex="-1">Silver Stud Earrings</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Financing Options</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="policy.html">Contact & Policy</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Refer Friends</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="py-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <h1 class="border border-black text-center">Our Policy</h1>
+              <div>
+                <h2>Return policy</h2>
+                1. Returns or exchanges are accepted within 7 days of the date of delivery. <br />
+                2. To be eligible for return or store credit, the item must be unused, in its original condition, and in the original packaging. <br />
+                3. Items that are non-returnable include custom made jewelry, jewelry that is marked as non-returnable, items bought with Acima, Snap finance, and Layaway. <br />
+                4. Upon approval for the return or cancelation (if shipped) of an item, a restocking fee will be applied in accordance with the price of the item provided below. <br />
+                <div class="d-flex gap-5">
+                  <div>
+                    <b>Item Price</b>
+                    <ul class="list-unstyled">
+                      <li>$1.00 - $45</li>
+                      <li>$45 - $100</li>
+                      <li>$101 - $300</li>
+                      <li>$301 - $500</li>
+                      <li>$501 - $900</li>
+                      <li>$901 - $1500</li>
+                      <li>$1501 - $2500</li>
+                      <li>$2501 - $6500</li>
+                      <li>$6501 - $10,000</li>
+                      <li>$10,001 - $15000</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <b>Fee restocking</b>
+                    <ul class="list-unstyled">
+                      <li>$10</li>
+                      <li>$15</li>
+                      <li>$30</li>
+                      <li>$40</li>
+                      <li>$50</li>
+                      <li>$65</li>
+                      <li>$100</li>
+                      <li>$210</li>
+                      <li>$320</li>
+                      <li>$420</li>
+                    </ul>
+                  </div>
+                </div>
+                <br />
+                <p>5. Once all the above policy is agreed upon, we will issue you a refund upon receiving the item. Refunds can take up to 3-5 business days to reach your credit card/bank account, depending on the financial institution.</p>
+                <h2>Shipping policy</h2>
+                <p>Read more All purchases will be shipped within 1-3 business days, estimating delivery of your item within 4-7 business days. To ensure a safe delivery experience, we exclusively rely on trusted shipping partners such as FedEx and UPS for all our item shipments.</p>
+                To guarantee the safe arrival of your purchase, all our jewelry requires an adult signature upon delivery. <br />
+                <h2>Gold & Silver Quality</h2>
+                Read more At AliJewelers, we are committed to providing our customers with high quality gold and silver jewelry. Our gold Jewelry is available in 10 karat (10k) and 14 karat (14k), while our silver is made from 925 sterling silver. We prioritize durability in our gold and silver jewelry to ensure long
+                lasting beauty and satisfaction for our customers. We do not sell anything that is fake, plated or bonded. <br />
+                <h2>Privacy Policy</h2>
+                Read more At AliJewelers, we value your privacy and are committed to protecting your personal information. This Privacy Policy outlines how we collect, use, disclose, and safeguard your information when you visit our website or make a purchase from our jewelry store. By accessing or using our services,
+                <div>
+                  <ul class="list-unstyled">
+                    <li>1. Information We Collect</li>
+                    <li>We may collect certain personal information from you, such as your name, email address, shipping address, payment information, and phone number. We collect this information when you voluntarily provide it to us during the purchase process or when you contact us with inquiries.</li>
+                    <li>2. Use of Information</li>
+                    <li>
+                      We use the collected information to process and fulfill your orders, communicate with you about your purchases, provide customer support, and improve our services. We may also use your information to send you promotional emails or newsletters if you have opted to receive them. You can opt-out of
+                      these communications at any time.
+                    </li>
+                    <li>3. Data Security</li>
+                    <li>
+                      We take the security of your personal information seriously and implement reasonable measures to protect it from unauthorized access, disclosure, alteration, or destruction. However, please note that no method of transmission over the internet or electronic storage is 100% secure, and we cannot
+                      guarantee absolute security.
+                    </li>
+                    <li>We are committed in protecting your privacy!</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-12">
+              <h1 class="border border-black text-center">Contact Us</h1>
+              <ul class="list-unstyled">
+                <li><h2>Returns or Cancelation</h2></li>
+                <li>For Returns or cancelations, please reach us at returnsalijewelers@gmail.com, call or message us at (830)752-5722 we will reply within 24 hours. Please include the following information when emailing us Thank You.</li>
+                <li></li>
+                <li>Your First and Last name</li>
+                <li></li>
+                <li>Order Number</li>
+                <li></li>
+                <li>Reason for the return or Cancelation</li>
+                <li></li>
+                <li><h2>Our Policy or Customer Service</h2></li>
+                <li>For questions about our policy or question regarding a particular item please reach us at servicealijewelers@gmail.com, call or message us at</li>
+                <li></li>
+                <li>(830)752-5722 we will reply within 24 hours. Please include the following information when emailing us Thank You.​</li>
+                <li></li>
+                <li>Item name or Sku</li>
+                <li></li>
+                <li>Your question</li>
+                <li></li>
+                <li><h2>Custom Orders</h2></li>
+                <li>Want something custom made for the right price, Please reach us at customealijewelers@gmail.com, call or message us at (830)752-5722 to get a free quote and we will reply within 24 hours. Please include the following information when emailing us Thank You.</li>
+                <li></li>
+                <li>Your first and last name</li>
+                <li></li>
+                <li>What you would like to custom make</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="border-top mt-5">
+      <div class="container text-center bg-white py-3">
+        <div class="row justify-content-center mx-auto">
+          <div class="col-md-5">
+            <h2>AliJewelers</h2>
+            <p class="lead">Operating Under Jewelry Center</p>
+            <small>Follow us on</small>
+            <div class="d-flex gap-1 justify-content-center pt-3">
+              <a href=""><img src="assets/images/tik-tok.png" alt="" width="40" /></a>
+              <a href=""><img src="assets/images/facebook.png" alt="" width="40" /></a>
+              <a href=""><img src="assets/images/social.png" alt="" width="40" /></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
